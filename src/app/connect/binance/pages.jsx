@@ -1,0 +1,51 @@
+"use client";
+
+import { useState } from "react";
+
+export default function BinanceConnect() {
+  const [walletAddress, setWalletAddress] = useState("Not Connected");
+  const [isWalletAvailable, setIsWalletAvailable] = useState(
+    typeof window !== "undefined" && window.BinanceChain !== undefined
+  );
+
+  const connectBinanceWallet = async () => {
+    // Confirm the wallet extension exists
+    if (typeof window !== "undefined" && window.BinanceChain) {
+      try {
+        const accounts = await window.BinanceChain.request({
+          method: "eth_requestAccounts",
+        });
+        setWalletAddress(accounts[0]);
+        console.log("Connected Address:", accounts[0]);
+      } catch (error) {
+        console.error("Connection Error:", error);
+      }
+    } else {
+      alert("Please install Binance Wallet extension!");
+      setIsWalletAvailable(false);
+    }
+  };
+
+  const disconnectBinanceWallet = () => {
+    setWalletAddress("Not Connected");
+    console.log("Wallet Disconnected");
+  };
+
+  return (
+    <div style={{ padding: "20px", textAlign: "center" }}>
+      <h2>Connect to Binance</h2>
+      {!isWalletAvailable && (
+        <p style={{ color: "red" }}>
+          Binance Wallet extension not detected. Please install it.
+        </p>
+      )}
+      <p>
+        <strong>Wallet Address:</strong> {walletAddress}
+      </p>
+      <div style={{ display: "flex", justifyContent: "center", gap: "10px" }}>
+        <button onClick={connectBinanceWallet}>Connect Binance Wallet</button>
+        <button onClick={disconnectBinanceWallet}>Disconnect Wallet</button>
+      </div>
+    </div>
+  );
+}
