@@ -1,0 +1,43 @@
+/* styles.module.css */
+
+.container {
+    padding: 20px;
+    text-align: center;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    margin: 50px auto;
+  }
+  
+  .heading {
+    font-size: 24px;
+    color: #333;
+  }
+  
+  .account {
+    font-size: 18px;
+    margin: 10px 0;
+    color: #555;
+  }
+  
+  .button {
+    background-color: #ff9900;
+    color: white;
+    font-size: 16px;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .button:hover {
+    background-color: #cc7a00;
+  }
+  
+  .button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+  }
+  

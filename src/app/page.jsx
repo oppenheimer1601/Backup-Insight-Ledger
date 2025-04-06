@@ -92,16 +92,41 @@ const Home = () => {
 
       {/* New Connect Wallets Section */}
       <div className={styles.connectSection}>
-        <h2>Track All Your Wallets & Exchanges From One Place</h2>
-        <p>Connect your entire portfolio to track, buy, swap, and stake your assets.</p>
-        <div className={styles.walletButtons}>
-          <Link href="/connect/binance"><button>Connect Binance</button></Link>
-          <Link href="/connect/metamask"><button>Connect MetaMask</button></Link>
-          <Link href="/connect/bitget"><button>Connect Bitget</button></Link>
-          <Link href="/connect/coinbase"><button>Connect Coinbase</button></Link>
-          <Link href="/connect/bybit"><button>Connect Bybit</button></Link>
-          <Link href="/connect/other"><button>Connect Other</button></Link>
-        </div>
+      <h2>Connect. Track. Trade.</h2>
+      <p>Link your wallets and exchanges in one place for effortless tracking, trading, and portfolio management.</p>
+  <div className={styles.walletButtons}>
+    <Link href="/connect/binance">
+      <button>
+        <img src="/assets/Binance_Logo.svg.png" alt="Binance" /> Binance
+      </button>
+    </Link>
+    <Link href="/connect/metamask">
+      <button>
+        <img src="/assets/MetaMask_Fox.svg.png" alt="MetaMask" /> MetaMask
+      </button>
+    </Link>
+    <Link href="/connect/bitget">
+      <button>
+        <img src="/assets/Bitget.png" alt="Bitget" /> Bitget
+      </button>
+    </Link>
+    <Link href="/connect/bybit">
+      <button>
+        <img src="/assets/Bybit.png" alt="Bybit" /> Bybit
+      </button>
+    </Link>
+    <Link href="/connect/other">
+      <button>
+         Others
+      </button>
+    </Link>
+  </div>
+</div>
+
+      <div className={styles.marketSummary}>
+        <h2>Global Crypto Market Overview</h2>
+        <p>Total Market Cap: <strong>{currency.symbol} {allCoin.reduce((acc, item) => acc + item.market_cap, 0).toLocaleString()}</strong></p>
+        <p>Total Cryptocurrencies: <strong>{allCoin.length}</strong></p>
       </div>
     </div>
   );

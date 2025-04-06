@@ -1,28 +1,35 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 export default function BinanceConnect() {
   const [walletAddress, setWalletAddress] = useState("Not Connected");
-  const [isWalletAvailable, setIsWalletAvailable] = useState(
-    typeof window !== "undefined" && window.BinanceChain !== undefined
-  );
+  const [isWalletAvailable, setIsWalletAvailable] = useState(false);
+
+  // Check for Binance Wallet availability on mount
+  useEffect(() => {
+    if (typeof window !== "undefined" && window.BinanceChain) {
+      setIsWalletAvailable(true);
+    }
+  }, []);
 
   const connectBinanceWallet = async () => {
-    // Confirm the wallet extension exists
-    if (typeof window !== "undefined" && window.BinanceChain) {
+    if (isWalletAvailable) {
       try {
         const accounts = await window.BinanceChain.request({
           method: "eth_requestAccounts",
         });
-        setWalletAddress(accounts[0]);
-        console.log("Connected Address:", accounts[0]);
+        if (accounts && accounts.length > 0) {
+          setWalletAddress(accounts[0]);
+          console.log("Connected Address:", accounts[0]);
+        } else {
+          console.error("No accounts found.");
+        }
       } catch (error) {
         console.error("Connection Error:", error);
       }
     } else {
       alert("Please install Binance Wallet extension!");
-      setIsWalletAvailable(false);
     }
   };
 

@@ -1,55 +1,52 @@
 "use client";
+
 import { useContext, useEffect, useState } from "react";
-import "./Coin.css";
 import { useParams } from "next/navigation";
 import { CoinContext } from "../../context/CoinContext";
 import LineChart from "../../components/LineChart/LineChart";
+import "./Coin.css";
 
 const Coin = () => {
   const { coinId } = useParams();
-  const [coinData, setCoinData] = useState();
-  const [historicalData, setHistoricalData] = useState();
+  const [coinData, setCoinData] = useState(null);
+  const [historicalData, setHistoricalData] = useState(null);
   const { currency } = useContext(CoinContext);
 
   const fetchCoinData = async () => {
-    const options = {
-      method: "GET",
-      headers: {
-        accept: "application/json",
-        "x-cg-demo-api-key": "CG-Vs9DjeQXfxoWqtdZra1hbqVZ",
-      },
-    };
-
     try {
       const res = await fetch(
         `https://api.coingecko.com/api/v3/coins/${coinId}`,
-        options
+        {
+          method: "GET",
+          headers: {
+            accept: "application/json",
+            "x-cg-demo-api-key": "CG-Vs9DjeQXfxoWqtdZra1hbqVZ",
+          },
+        }
       );
       const data = await res.json();
       setCoinData(data);
     } catch (err) {
-      console.error(err);
+      console.error("Error fetching coin data:", err);
     }
   };
 
   const fetchHistoricalData = async () => {
-    const options = {
-      method: "GET",
-      headers: {
-        accept: "application/json",
-        "x-cg-demo-api-key": "CG-Vs9DjeQXfxoWqtdZra1hbqVZ",
-      },
-    };
-
     try {
       const res = await fetch(
         `https://api.coingecko.com/api/v3/coins/${coinId}/market_chart?vs_currency=${currency.name}&days=10&interval=daily`,
-        options
+        {
+          method: "GET",
+          headers: {
+            accept: "application/json",
+            "x-cg-demo-api-key": "CG-Vs9DjeQXfxoWqtdZra1hbqVZ",
+          },
+        }
       );
       const data = await res.json();
       setHistoricalData(data);
     } catch (err) {
-      console.error(err);
+      console.error("Error fetching historical data:", err);
     }
   };
 

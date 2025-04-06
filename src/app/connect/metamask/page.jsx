@@ -2,6 +2,7 @@
 
 import { useEffect, useState, useRef } from "react";
 import MetaMaskOnboarding from "@metamask/onboarding";
+import styles from "./styles.module.css"; 
 
 const forwarderOrigin = "http://localhost:3000";
 
@@ -11,16 +12,13 @@ export default function MetamaskConnect() {
   const [account, setAccount] = useState(null);
   const onboardingRef = useRef(null);
 
-  // Helper to determine if MetaMask is installed
   const isMetaMaskInstalled = () =>
     Boolean(window.ethereum && window.ethereum.isMetaMask);
 
   useEffect(() => {
-    // Initialize the MetaMaskOnboarding instance once
     if (!onboardingRef.current) {
       onboardingRef.current = new MetaMaskOnboarding({ forwarderOrigin });
     }
-    // Update button text based on installation status
     if (!isMetaMaskInstalled()) {
       setButtonText("Install MetaMask");
     } else {
@@ -30,7 +28,6 @@ export default function MetamaskConnect() {
 
   const handleConnectClick = async () => {
     if (!isMetaMaskInstalled()) {
-      // If MetaMask is not installed, begin onboarding
       onboardingRef.current.startOnboarding();
     } else {
       setButtonDisabled(true);
@@ -52,12 +49,16 @@ export default function MetamaskConnect() {
   };
 
   return (
-    <div style={{ padding: "20px", textAlign: "center" }}>
-      <h2>MetaMask Connection</h2>
-      <p>
+    <div className={styles.container}>
+      <h2 className={styles.heading}>MetaMask Connection</h2>
+      <p className={styles.account}>
         <strong>Account:</strong> {account ? account : "Not connected"}
       </p>
-      <button onClick={handleConnectClick} disabled={isButtonDisabled}>
+      <button
+        className={styles.button}
+        onClick={handleConnectClick}
+        disabled={isButtonDisabled}
+      >
         {buttonText}
       </button>
     </div>

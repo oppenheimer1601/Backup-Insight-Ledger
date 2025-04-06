@@ -11,6 +11,8 @@ import {
   SignUpButton,
   UserButton,
 } from "@clerk/nextjs";
+import { SignUp } from "@clerk/nextjs";
+
 import "./globals.css";
 import Footer from "../components/Footer/Footer";
 import CoinContextProvider, { CoinContext } from "../context/CoinContext";
@@ -41,29 +43,35 @@ const Header = () => {
           height={50}
         />
       </Link>
-
+      
       <ul className={headerStyles.navLinks}>
         <li>
           <Link href="/">Home</Link>
         </li>
         <li>
-          <Link href="#features">Features</Link>
+          <Link href="/features">Features</Link>
         </li>
         <li>
-          <Link href="#pricing">Pricing</Link>
+          <Link href="/blog">Blog</Link>
         </li>
         <li>
-          <Link href="#blog">Blog</Link>
+          <Link href="/about">About</Link>
         </li>
         <li>
-          <Link href="#about">About</Link>
-        </li>
-        <li>
-          <Link href="#contact">Contact</Link>
+          <Link href="/contact">Contact</Link>
         </li>
       </ul>
+      
 
       <div className={headerStyles.navRight}>
+      <ul>
+      <li>
+  <Link href="/portfolio-by-address">
+    <button className={headerStyles.portfolioButton}>Portfolio Tracker</button>
+  </Link>
+</li>
+
+      </ul>
         <select onChange={currencyHandler} defaultValue="usd">
           <option value="usd">USD</option>
           <option value="eur">EUR</option>
@@ -72,8 +80,10 @@ const Header = () => {
 
         {/* Clerk authentication components: Show SignIn/SignUp when signed out and the UserButton when signed in */}
         <SignedOut>
-          <SignInButton />
-          <SignUpButton />
+          {/* <SignInButton/> */}
+          {/* <SignUpButton /> */}
+          <Link className="sg-btn" href="/sign-in">Sign In</Link>
+          <Link className="sg-btn" href="/sign-up">Sign Up</Link>
         </SignedOut>
         <SignedIn>
           <UserButton />

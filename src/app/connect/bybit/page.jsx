@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import styles from "./styles.module.css"; // Import CSS module
 
 export default function BybitConnect() {
   const [walletAvailable, setWalletAvailable] = useState(false);
@@ -40,14 +41,21 @@ export default function BybitConnect() {
   };
 
   return (
-    <div style={{ padding: "20px", textAlign: "center" }}>
-      <h2>Bybit Wallet Connection</h2>
-      <p>
+    <div className={styles.container}>
+      <h2 className={styles.heading}>Bybit Wallet Connection</h2>
+      <p className={styles.account}>
         <strong>Account:</strong> {account ? account : "Not Connected"}
       </p>
-      <button onClick={connectBybit} disabled={isButtonDisabled}>
+      <button
+        className={styles.button}
+        onClick={connectBybit}
+        disabled={isButtonDisabled}
+      >
         {walletAvailable ? buttonText : "Install Bybit Wallet"}
       </button>
+      
     </div>
+    
   );
 }
+

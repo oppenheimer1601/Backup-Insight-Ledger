@@ -3,6 +3,7 @@
 import { useState, useRef } from "react";
 import WalletConnect from "@walletconnect/client";
 import QRCodeModal from "@walletconnect/qrcode-modal";
+import styles from "./styles.module.css"; // Import CSS module
 
 export default function BitgetWalletConnect() {
   const [selectedAddress, setSelectedAddress] = useState("");
@@ -29,7 +30,7 @@ export default function BitgetWalletConnect() {
       }
       setChainId(chainId);
     }
-    
+
     // Save the connector instance
     setConnector(_connector);
     connectorRef.current = _connector;
@@ -70,18 +71,20 @@ export default function BitgetWalletConnect() {
   };
 
   return (
-    <div style={{ padding: "20px", textAlign: "center" }}>
-      <h1>Bitget Wallet Connection</h1>
-      <div style={{ marginBottom: "10px" }}>
-        <button onClick={connect} style={{ marginRight: "10px" }}>
+    <div className={styles.container}>
+      <h1 className={styles.heading}>Bitget Wallet Connection</h1>
+      <div className={styles.buttonContainer}>
+        <button className={styles.button} onClick={connect} style={{ marginRight: "10px" }}>
           Connect Bitget Wallet
         </button>
-        <button onClick={disconnect}>Disconnect</button>
+        <button className={styles.button} onClick={disconnect}>
+          Disconnect
+        </button>
       </div>
-      <p>
+      <p className={styles.account}>
         <strong>Address:</strong> {selectedAddress || "Not Connected"}
       </p>
-      <p>
+      <p className={styles.account}>
         <strong>Chain ID:</strong> {chainId}
       </p>
     </div>

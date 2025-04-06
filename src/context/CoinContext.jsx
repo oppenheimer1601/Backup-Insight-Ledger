@@ -1,8 +1,8 @@
-"use client"; // Ensures the context runs on the client side
+"use client";
 
 import { createContext, useEffect, useState } from "react";
 
-export const CoinContext = createContext(null); // Ensure default value is null
+export const CoinContext = createContext(null);
 
 const CoinContextProvider = ({ children }) => {
   const [allCoin, setAllCoin] = useState([]);
@@ -12,7 +12,7 @@ const CoinContextProvider = ({ children }) => {
   });
 
   const fetchAllCoin = async () => {
-    if (!currency || !currency.name) return; // Prevent API call if currency is not set
+    if (!currency || !currency.name) return;
 
     try {
       const response = await fetch(
