@@ -33,15 +33,8 @@ const Header = () => {
 
   return (
     <header className={headerStyles.navbar}>
-      <Link href="/" passHref>
-        {/* Notice that we refer to the asset using its URL path since it's in the public folder */}
-        <NextImage
-          src="/assets/logo.png"
-          alt="Logo"
-          className={headerStyles.logo}
-          width={100}
-          height={50}
-        />
+      <Link href="/">
+        <h2>InsightLedger</h2>
       </Link>
       
       <ul className={headerStyles.navLinks}>
@@ -92,6 +85,7 @@ const Header = () => {
     </header>
   );
 };
+
 
 export default function RootLayout({ children }) {
   return (

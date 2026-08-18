@@ -1,0 +1,3 @@
+{
+  "/api/getWalletAge": "pages/api/getWalletAge.js"
+}

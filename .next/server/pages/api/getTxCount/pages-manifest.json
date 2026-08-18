@@ -1,0 +1,3 @@
+{
+  "/api/getTxCount": "pages/api/getTxCount.js"
+}

@@ -30,11 +30,15 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-=======
+#
 # CryptoNext
->>>>>>> 31b475eb6c111a2579edfe6cad2a59b6d48e777a
+
+# Things to keep in mind, this repo is only for the owner, 
+# please update the env files
+- NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
+- CLERK_SECRET_KEY=
+- ETHERSCAN_API_KEY=
+- NEXT_PUBLIC_HOST_URL=
+- NEXT_PUBLIC_CLERK_SIGN_IN_URL=
+- NEXT_PUBLIC_CLERK_SIGN_UP_URL=
+

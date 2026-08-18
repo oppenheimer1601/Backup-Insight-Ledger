@@ -1,0 +1,44 @@
+/* [project]/src/app/connect/bitget/styles.module.css [app-client] (css) */
+.styles-module__zAsu0W__container {
+  padding: 20px;
+  text-align: center;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px #0003;
+  max-width: 400px;
+  margin: 50px auto;
+}
+
+.styles-module__zAsu0W__heading {
+  font-size: 24px;
+  color: #333;
+}
+
+.styles-module__zAsu0W__account {
+  font-size: 18px;
+  margin: 10px 0;
+  color: #555;
+}
+
+.styles-module__zAsu0W__button {
+  background-color: #f90;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all .3s;
+}
+
+.styles-module__zAsu0W__button:hover {
+  background-color: #cc7a00;
+}
+
+.styles-module__zAsu0W__button:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+
+/*# sourceMappingURL=src_app_connect_bitget_styles_module_7a9567b1.css.map*/

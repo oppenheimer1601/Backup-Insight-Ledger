@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/src/components/Footer/Footer.module.css"],"sourcesContent":[".footer {\r\n    background-color: transparent;\r\n    color: #f0f0f0;\r\n    padding: 40px 20px;\r\n    text-align: center;\r\n    font-family: 'Arial', sans-serif;\r\n}\r\n\r\n.footerBottom {\r\n    margin-top: 20px;\r\n    font-size: 14px;\r\n    color: #bbb;\r\n}\r\n\r\n.footerBottom a {\r\n    color: #bbb;\r\n    text-decoration: none;\r\n    margin: 0 5px;\r\n    transition: color 0.3s ease-in-out;\r\n}\r\n\r\n.footerBottom a:hover {\r\n    text-decoration: underline;\r\n    color: #fff;\r\n}\r\n"],"names":[],"mappings":"AAAA;;;;;;;;AAQA;;;;;;AAMA;;;;;;;AAOA"}}]
+}

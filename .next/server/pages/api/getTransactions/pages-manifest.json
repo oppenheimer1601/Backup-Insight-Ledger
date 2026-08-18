@@ -1,0 +1,3 @@
+{
+  "/api/getTransactions": "pages/api/getTransactions.js"
+}

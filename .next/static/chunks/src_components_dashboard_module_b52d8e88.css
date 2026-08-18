@@ -1,0 +1,21 @@
+/* [project]/src/components/dashboard.module.css [app-client] (css) */
+.dashboard-module__fCTfaG__dashboardContainer {
+  padding: 20px;
+  text-align: center;
+  background-color: #f7f7f7;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px #0000001a;
+}
+
+.dashboard-module__fCTfaG__dashboardContainer h2 {
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.dashboard-module__fCTfaG__dashboardContainer p {
+  margin: 8px 0;
+  font-size: 1rem;
+  color: #555;
+}
+
+/*# sourceMappingURL=src_components_dashboard_module_b52d8e88.css.map*/

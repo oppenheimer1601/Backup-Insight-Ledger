@@ -1,0 +1,87 @@
+/* [project]/src/app/contact/contact.module.css [app-client] (css) */
+.contact-module__swMWYG__container {
+  max-width: 900px;
+  margin: auto;
+  padding: 50px;
+  text-align: center;
+}
+
+.contact-module__swMWYG__heading {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.contact-module__swMWYG__description {
+  font-size: 1.2rem;
+  color: #959595;
+  margin-bottom: 30px;
+}
+
+.contact-module__swMWYG__contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-module__swMWYG__label {
+  text-align: left;
+  font-weight: bold;
+}
+
+.contact-module__swMWYG__input, .contact-module__swMWYG__textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.contact-module__swMWYG__textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.contact-module__swMWYG__submitButton {
+  background: linear-gradient(45deg, #100075, #5b00e5);
+  color: #fff;
+  padding: 10px 15px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background .3s, transform .2s;
+}
+
+.contact-module__swMWYG__submitButton:hover {
+  background: linear-gradient(45deg, #0d005b, #4a00c2);
+  transform: scale(1.05);
+}
+
+.contact-module__swMWYG__contactInfo {
+  margin-top: 20px;
+  font-size: 1rem;
+  color: #959595;
+  text-align: left;
+}
+
+.contact-module__swMWYG__backButton {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  font-weight: bold;
+  background: linear-gradient(45deg, #100075, #5b00e5);
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background .3s, transform .2s;
+}
+
+.contact-module__swMWYG__backButton:hover {
+  background: linear-gradient(45deg, #0d005b, #4a00c2);
+  transform: scale(1.05);
+}
+
+
+/*# sourceMappingURL=src_app_contact_contact_module_271ab8f9.css.map*/

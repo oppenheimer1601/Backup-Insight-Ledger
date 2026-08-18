@@ -1,0 +1,53 @@
+/* [project]/src/app/portfolio-by-address/PortfolioByAddress.module.css [app-client] (css) */
+.PortfolioByAddress-module__NVfuja__container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  color: #fff;
+}
+
+.PortfolioByAddress-module__NVfuja__inputContainer {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.PortfolioByAddress-module__NVfuja__inputContainer input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.PortfolioByAddress-module__NVfuja__inputContainer button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.PortfolioByAddress-module__NVfuja__portfolioTable table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.PortfolioByAddress-module__NVfuja__portfolioTable th, .PortfolioByAddress-module__NVfuja__portfolioTable td {
+  border: 1px solid #444;
+  padding: 10px;
+  text-align: center;
+}
+
+.PortfolioByAddress-module__NVfuja__portfolioTable th {
+  background-color: #333;
+}
+
+.PortfolioByAddress-module__NVfuja__portfolioTable td {
+  background-color: #222;
+}
+
+.PortfolioByAddress-module__NVfuja__totalTitle {
+  margin-top: 20px;
+  text-align: right;
+}
+
+
+/*# sourceMappingURL=src_app_portfolio-by-address_PortfolioByAddress_module_9763fce8.css.map*/

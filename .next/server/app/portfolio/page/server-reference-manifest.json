@@ -1,0 +1,49 @@
+{
+  "node": {
+    "7f2a63a7feb29dee849f63cfa5d1c2edfb3373693a": {
+      "workers": {
+        "app/portfolio/page": {
+          "moduleId": "[project]/.next-internal/server/app/portfolio/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/portfolio/page": "action-browser"
+      }
+    },
+    "7fa3f5906975e190991c2f768134701024cf135e69": {
+      "workers": {
+        "app/portfolio/page": {
+          "moduleId": "[project]/.next-internal/server/app/portfolio/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/portfolio/page": "action-browser"
+      }
+    },
+    "7fde9230de6323090b6cad0b3e8ddb7bc263ac0f2a": {
+      "workers": {
+        "app/portfolio/page": {
+          "moduleId": "[project]/.next-internal/server/app/portfolio/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/portfolio/page": "action-browser"
+      }
+    },
+    "7fdfb21a81c395a81d0670755eedc217f6907c40d4": {
+      "workers": {
+        "app/portfolio/page": {
+          "moduleId": "[project]/.next-internal/server/app/portfolio/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/portfolio/page": "action-browser"
+      }
+    }
+  },
+  "edge": {}
+}

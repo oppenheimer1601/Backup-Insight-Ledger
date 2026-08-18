@@ -1,0 +1,6 @@
+{
+  "/connect/metamask/page": "app/connect/metamask/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js",
+  "/portfolio-by-address/page": "app/portfolio-by-address/page.js"
+}

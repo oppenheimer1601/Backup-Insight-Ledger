@@ -1,0 +1,115 @@
+/* [project]/src/components/Navbar/Navbar.module.css [app-client] (css) */
+.Navbar-module___rHu7W__navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  color: #ddd;
+  background: #0c0c1bcc;
+  box-shadow: 0 4px 10px #0000001a;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.Navbar-module___rHu7W__navbar .Navbar-module___rHu7W__logo {
+  height: 50px;
+  width: 50px;
+  transition: transform .3s ease-in-out;
+}
+
+.Navbar-module___rHu7W__navbar .Navbar-module___rHu7W__logo:hover {
+  transform: scale(1.1);
+}
+
+.Navbar-module___rHu7W__navbar ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.Navbar-module___rHu7W__navbar li {
+  text-decoration: none;
+  cursor: pointer;
+  color: #f1f1f1;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color .3s ease-in-out;
+}
+
+.Navbar-module___rHu7W__navbar li:hover {
+  color: #5b71ff;
+}
+
+.Navbar-module___rHu7W__portfolioButton {
+  margin-right: auto;
+  border: none;
+  background: linear-gradient(45deg, #100075, #5b00e5);
+  color: #fff;
+  font-size: 15px;
+  padding: 10px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all .3s;
+}
+
+.Navbar-module___rHu7W__portfolioButton:hover {
+  transform: scale(1.05);
+  background: linear-gradient(45deg, #5b00e5, #100075);
+}
+
+.Navbar-module___rHu7W__navRight {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.Navbar-module___rHu7W__navbar select {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background: none;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all .3s;
+}
+
+.Navbar-module___rHu7W__navbar select:hover {
+  border-color: #333;
+}
+
+.Navbar-module___rHu7W__navbar option {
+  background-color: #0c0c1b;
+  color: #fff;
+}
+
+@media (width <= 900px) {
+  .Navbar-module___rHu7W__navbar {
+    padding: 16px 8%;
+  }
+
+  .Navbar-module___rHu7W__navbar button {
+    gap: 8px;
+    padding: 8px 18px;
+    font-size: 14px;
+  }
+}
+
+@media (width <= 768px) {
+  .Navbar-module___rHu7W__navbar {
+    padding: 16px 5%;
+  }
+
+  .Navbar-module___rHu7W__navbar button img {
+    width: 12px;
+  }
+
+  .Navbar-module___rHu7W__navbar ul {
+    display: none;
+  }
+}
+
+/*# sourceMappingURL=src_components_Navbar_Navbar_module_b52d8e88.css.map*/

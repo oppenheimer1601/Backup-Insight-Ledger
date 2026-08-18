@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/src/app/portfolio/Portfolio.module.css"],"sourcesContent":[".container {\r\n    max-width: 900px;\r\n    margin: 0 auto;\r\n    padding: 20px;\r\n    color: white;\r\n  }\r\n  \r\n  .portfolioTable {\r\n    width: 100%;\r\n    border-collapse: collapse;\r\n    margin-top: 20px;\r\n  }\r\n  \r\n  .portfolioTable th,\r\n  .portfolioTable td {\r\n    border: 1px solid #444;\r\n    padding: 10px;\r\n    text-align: center;\r\n  }\r\n  \r\n  .portfolioTable input {\r\n    width: 80px;\r\n    padding: 5px;\r\n  }\r\n  \r\n  .total {\r\n    margin-top: 30px;\r\n    text-align: right;\r\n  }\r\n  "],"names":[],"mappings":"AAAA;;;;;;;AAOE;;;;;;AAMA;;;;;;AAOA;;;;;AAKA"}}]
+}

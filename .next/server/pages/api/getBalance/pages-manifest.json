@@ -1,0 +1,3 @@
+{
+  "/api/getBalance": "pages/api/getBalance.js"
+}

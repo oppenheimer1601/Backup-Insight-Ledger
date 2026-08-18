@@ -1,0 +1,31 @@
+/* [project]/src/app/portfolio/Portfolio.module.css [app-client] (css) */
+.Portfolio-module__waoPaG__container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  color: #fff;
+}
+
+.Portfolio-module__waoPaG__portfolioTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.Portfolio-module__waoPaG__portfolioTable th, .Portfolio-module__waoPaG__portfolioTable td {
+  border: 1px solid #444;
+  padding: 10px;
+  text-align: center;
+}
+
+.Portfolio-module__waoPaG__portfolioTable input {
+  width: 80px;
+  padding: 5px;
+}
+
+.Portfolio-module__waoPaG__total {
+  margin-top: 30px;
+  text-align: right;
+}
+
+/*# sourceMappingURL=src_app_portfolio_Portfolio_module_b52d8e88.css.map*/

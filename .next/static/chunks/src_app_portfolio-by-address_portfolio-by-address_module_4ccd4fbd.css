@@ -1,0 +1,61 @@
+/* [project]/src/app/portfolio-by-address/portfolio-by-address.module.css [app-client] (css) */
+.portfolio-by-address-module__tdlq9q__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0b004e, #1d152f, #002834);
+  min-height: 100vh;
+}
+
+.portfolio-by-address-module__tdlq9q__title {
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.portfolio-by-address-module__tdlq9q__form {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+  background: linear-gradient(135deg, #0b004e, #1d152f, #002834);
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px #0000001a;
+}
+
+.portfolio-by-address-module__tdlq9q__input {
+  padding: .5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  width: 300px;
+}
+
+.portfolio-by-address-module__tdlq9q__button {
+  margin-right: auto;
+  border: none;
+  background: linear-gradient(45deg, #100075, #5b00e5);
+  color: #fff;
+  font-size: 15px;
+  padding: 10px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all .3s;
+}
+
+.portfolio-by-address-module__tdlq9q__button:hover {
+  background-color: #005bb5;
+}
+
+.portfolio-by-address-module__tdlq9q__error {
+  color: red;
+  margin-top: 1rem;
+}
+
+
+/*# sourceMappingURL=src_app_portfolio-by-address_portfolio-by-address_module_4ccd4fbd.css.map*/

@@ -1,0 +1,81 @@
+/* [project]/src/app/blog/styles.module.css [app-client] (css) */
+.styles-module__uWvxJG__container {
+  max-width: 900px;
+  margin: auto;
+  padding: 50px;
+  text-align: center;
+}
+
+.styles-module__uWvxJG__heading {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.styles-module__uWvxJG__description {
+  font-size: 1.2rem;
+  color: #959595;
+  margin-bottom: 30px;
+}
+
+.styles-module__uWvxJG__blogList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.styles-module__uWvxJG__blogPost {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  transition: all .3s;
+}
+
+.styles-module__uWvxJG__blogPost:hover {
+  box-shadow: 0 5px 10px #0000001a;
+}
+
+.styles-module__uWvxJG__title {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+}
+
+.styles-module__uWvxJG__excerpt {
+  color: gray;
+  font-size: 1rem;
+}
+
+.styles-module__uWvxJG__date {
+  font-size: .9rem;
+  color: #9a9a9a;
+  margin-bottom: 10px;
+}
+
+.styles-module__uWvxJG__readMore {
+  color: #5b00e5;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.styles-module__uWvxJG__readMore:hover {
+  text-decoration: underline;
+}
+
+.styles-module__uWvxJG__backButton {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  background: linear-gradient(45deg, #100075, #5b00e5);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background .3s, transform .2s;
+}
+
+.styles-module__uWvxJG__backButton:hover {
+  background: linear-gradient(45deg, #0d005b, #4a00c2);
+  transform: scale(1.05);
+}
+
+/*# sourceMappingURL=src_app_blog_styles_module_b52d8e88.css.map*/

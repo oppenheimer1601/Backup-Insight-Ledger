@@ -1,0 +1,173 @@
+(globalThis.TURBOPACK = globalThis.TURBOPACK || []).push(["static/chunks/src_app_connect_bitget_page_jsx_3498ba10._.js", {
+
+"[project]/src/app/connect/bitget/page.jsx [app-client] (ecmascript)": ((__turbopack_context__) => {
+"use strict";
+
+var { g: global, __dirname, k: __turbopack_refresh__, m: module } = __turbopack_context__;
+{
+__turbopack_context__.s({
+    "default": (()=>BitgetWalletConnect)
+});
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$walletconnect$2f$client$2f$dist$2f$esm$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@walletconnect/client/dist/esm/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$walletconnect$2f$qrcode$2d$modal$2f$dist$2f$cjs$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@walletconnect/qrcode-modal/dist/cjs/index.js [app-client] (ecmascript)");
+;
+var _s = __turbopack_context__.k.signature();
+"use client";
+;
+;
+;
+function BitgetWalletConnect() {
+    _s();
+    const [selectedAddress, setSelectedAddress] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("");
+    const [chainId, setChainId] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(1);
+    const [connector, setConnector] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(null);
+    const connectorRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const connect = async ()=>{
+        const bridge = "https://bridge.walletconnect.org";
+        // Initialize WalletConnect for Bitget Wallet
+        const _connector = new __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$walletconnect$2f$client$2f$dist$2f$esm$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"]({
+            bridge,
+            qrcodeModal: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$walletconnect$2f$qrcode$2d$modal$2f$dist$2f$cjs$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"]
+        });
+        // If not already connected, create a new session (will trigger QR code modal)
+        if (!_connector.connected) {
+            await _connector.createSession();
+        } else {
+            // If already connected, update state with existing session info.
+            const { accounts, chainId } = _connector;
+            if (accounts && accounts.length > 0) {
+                setSelectedAddress(accounts[0]);
+            }
+            setChainId(chainId);
+        }
+        // Save the connector instance
+        setConnector(_connector);
+        connectorRef.current = _connector;
+        // Initialize event listeners
+        initEvents(_connector);
+    };
+    const initEvents = (_connector)=>{
+        _connector.on("connect", (error, payload)=>{
+            if (error) throw error;
+            // Get updated accounts and chainId from the payload
+            const { accounts, chainId } = payload.params[0];
+            setSelectedAddress(accounts[0]);
+            setChainId(chainId);
+            console.log("Connected Address:", accounts[0]);
+        });
+        _connector.on("disconnect", (error)=>{
+            if (error) throw error;
+            // Reset state upon disconnection
+            setSelectedAddress("");
+            setChainId(1);
+            setConnector(null);
+            connectorRef.current = null;
+            console.log("Wallet Disconnected");
+        });
+    };
+    const disconnect = async ()=>{
+        if (connectorRef.current) {
+            await connectorRef.current.killSession();
+            setSelectedAddress("");
+            setChainId(1);
+            setConnector(null);
+            connectorRef.current = null;
+        }
+    };
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        style: {
+            padding: "20px",
+            textAlign: "center"
+        },
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
+                children: "Bitget Wallet Connection"
+            }, void 0, false, {
+                fileName: "[project]/src/app/connect/bitget/page.jsx",
+                lineNumber: 74,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                style: {
+                    marginBottom: "10px"
+                },
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                        onClick: connect,
+                        style: {
+                            marginRight: "10px"
+                        },
+                        children: "Connect Bitget Wallet"
+                    }, void 0, false, {
+                        fileName: "[project]/src/app/connect/bitget/page.jsx",
+                        lineNumber: 76,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                        onClick: disconnect,
+                        children: "Disconnect"
+                    }, void 0, false, {
+                        fileName: "[project]/src/app/connect/bitget/page.jsx",
+                        lineNumber: 79,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/app/connect/bitget/page.jsx",
+                lineNumber: 75,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                        children: "Address:"
+                    }, void 0, false, {
+                        fileName: "[project]/src/app/connect/bitget/page.jsx",
+                        lineNumber: 82,
+                        columnNumber: 9
+                    }, this),
+                    " ",
+                    selectedAddress || "Not Connected"
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/app/connect/bitget/page.jsx",
+                lineNumber: 81,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                        children: "Chain ID:"
+                    }, void 0, false, {
+                        fileName: "[project]/src/app/connect/bitget/page.jsx",
+                        lineNumber: 85,
+                        columnNumber: 9
+                    }, this),
+                    " ",
+                    chainId
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/app/connect/bitget/page.jsx",
+                lineNumber: 84,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/src/app/connect/bitget/page.jsx",
+        lineNumber: 73,
+        columnNumber: 5
+    }, this);
+}
+_s(BitgetWalletConnect, "Z5XX++Mk4Dt6JWjSMxBTaFwEQLo=");
+_c = BitgetWalletConnect;
+var _c;
+__turbopack_context__.k.register(_c, "BitgetWalletConnect");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(module, globalThis.$RefreshHelpers$);
+}
+}}),
+}]);
+
+//# sourceMappingURL=src_app_connect_bitget_page_jsx_3498ba10._.js.map

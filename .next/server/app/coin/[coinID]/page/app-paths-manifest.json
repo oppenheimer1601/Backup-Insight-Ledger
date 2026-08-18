@@ -1,0 +1,3 @@
+{
+  "/coin/[coinID]/page": "app/coin/[coinID]/page.js"
+}

@@ -1,0 +1,82 @@
+/* [project]/src/app/about/about.module.css [app-client] (css) */
+.about-module__8TymFG__container {
+  text-align: center;
+  padding: 50px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.about-module__8TymFG__heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.about-module__8TymFG__description {
+  font-size: 1.2rem;
+  color: #959595;
+  margin-bottom: 30px;
+}
+
+.about-module__8TymFG__section {
+  background: #1000750d;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.about-module__8TymFG__section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.about-module__8TymFG__section p {
+  font-size: 1.1rem;
+  color: #959595;
+}
+
+.about-module__8TymFG__list {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.about-module__8TymFG__list li {
+  margin: 10px 0;
+  padding: 10px;
+  background: #1000751a;
+  border-left: 5px solid #5b00e5;
+  border-radius: 5px;
+}
+
+.about-module__8TymFG__email {
+  color: #5b00e5;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.about-module__8TymFG__email:hover {
+  text-decoration: underline;
+}
+
+.about-module__8TymFG__backButton {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  background: linear-gradient(45deg, #100075, #5b00e5);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background .3s, transform .2s;
+}
+
+.about-module__8TymFG__backButton:hover {
+  background: linear-gradient(45deg, #0d005b, #4a00c2);
+  transform: scale(1.05);
+}
+
+
+/*# sourceMappingURL=src_app_about_about_module_b5a66c03.css.map*/

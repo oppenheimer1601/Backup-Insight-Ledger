@@ -1,0 +1,65 @@
+/* [project]/src/components/dashboard.module.css [app-client] (css) */
+.dashboard-module__fCTfaG__dashboardContainer {
+  padding: 20px;
+  text-align: center;
+  background-color: #f7f7f7;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px #0000001a;
+}
+
+.dashboard-module__fCTfaG__dashboardContainer h2 {
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.dashboard-module__fCTfaG__dashboardContainer p {
+  margin: 8px 0;
+  font-size: 1rem;
+  color: #555;
+}
+
+
+/* [project]/src/app/connect/metamask/styles.module.css [app-client] (css) */
+.styles-module__k2C__G__container {
+  padding: 20px;
+  text-align: center;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px #0003;
+  max-width: 400px;
+  margin: 50px auto;
+}
+
+.styles-module__k2C__G__heading {
+  font-size: 24px;
+  color: #333;
+}
+
+.styles-module__k2C__G__account {
+  font-size: 18px;
+  margin: 10px 0;
+  color: #555;
+}
+
+.styles-module__k2C__G__button {
+  background-color: #f90;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all .3s;
+}
+
+.styles-module__k2C__G__button:hover {
+  background-color: #cc7a00;
+}
+
+.styles-module__k2C__G__button:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+
+/*# sourceMappingURL=src_99f5ae42._.css.map*/

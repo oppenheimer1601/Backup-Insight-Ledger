@@ -1,0 +1,3 @@
+{
+  "/api/getAvgTxValue": "pages/api/getAvgTxValue.js"
+}

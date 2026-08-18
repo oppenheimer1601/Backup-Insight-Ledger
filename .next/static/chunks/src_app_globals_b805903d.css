@@ -1,0 +1,22 @@
+@import "https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap";
+/* [project]/src/app/globals.css [app-client] (css) */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Outfit, sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.app {
+  min-height: 100vh;
+  color: #fff;
+  background: linear-gradient(135deg, #0b004e, #1d152f, #002834);
+}
+
+
+/*# sourceMappingURL=src_app_globals_b805903d.css.map*/

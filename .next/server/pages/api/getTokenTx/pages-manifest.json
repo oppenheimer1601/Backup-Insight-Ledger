@@ -1,0 +1,3 @@
+{
+  "/api/getTokenTx": "pages/api/getTokenTx.js"
+}
